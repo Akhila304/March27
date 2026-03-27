@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+    <nav class="bg-yellow-300 text-black shadow-md p-4 flex justify-between items-center fixed top-0 w-full z-50">
+    <h1 class="text-xl font-bold">Akhila</h1>
+    <ul class="flex space-x-6 font-medium">
+      <li><a href="#home" class="hover:text-white">Home</a></li>
+      <li><a href="#about" class="hover:text-white">About</a></li>
+      <li><a href="#skills" class="hover:text-white">Skills</a></li>
+      <li><a href="#projects" class="hover:text-white">Projects</a></li>
+      <li><a href="#contact" class="hover:text-white">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-[75vh] bg-yellow-400 flex items-center">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-8">
+      
+      <!-- Left Content -->
+      <div>
+        <h2 class="text-5xl font-extrabold leading-tight">
+          Hello, I'm <br>
+          <span class="text-white">Akhila M</span>
+        </h2>
+        <p class="mt-4 text-lg text-gray-800">
+          Full Stack Developer who loves building modern, user-friendly web applications.
+        </p>
+        
+        <div class="mt-6 space-x-4">
+          <a href="#projects" class="bg-black text-white px-6 py-2 rounded shadow hover:bg-gray-800">View Projects</a>
+          <a href="#contact" class="border border-black px-6 py-2 rounded hover:bg-black hover:text-white">Contact Me</a>
+        </div>
+      </div>
+
+      <!--Image -->
+<div class="flex justify-center">
+  <div class="bg-white p-1 rounded-full shadow-xl">
+    <img src="akhila.jpeg" alt="My Photo" 
+         class="w-64 h-64 object-cover rounded-full">
+  </div>
+</div>
+  </section>
+
+  <!-- About Section-->
+  <section id="about" class="py-12 px-6 bg-white">
+    <h2 class="text-3xl font-bold mb-6 text-center">About Me</h2>
+    <p class="max-w-2xl mx-auto text-center">
+      I am a fresher with strong interest in web development. I enjoy creating clean UI designs and working on MERN stack projects.
+    </p>
+  </section>
+
+  <!-- Skills-->
+  <section id="skills" class="py-12 bg-yellow-400">
+    <h2 class="text-3xl font-bold text-center mb-6">Skills</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+      <span class="bg-white px-4 py-2 rounded shadow">HTML</span>
+      <span class="bg-white px-4 py-2 rounded shadow">CSS</span>
+      <span class="bg-white px-4 py-2 rounded shadow">JavaScript</span>
+      <span class="bg-white px-4 py-2 rounded shadow">Bootstrap</span>
+      <span class="bg-white px-4 py-2 rounded shadow">React</span>
+      <span class="bg-white px-4 py-2 rounded shadow">Node.js</span>
+      <span class="bg-white px-4 py-2 rounded shadow">Express.js</span>
+      <span class="bg-white px-4 py-2 rounded shadow">MongoDB</span>
+    </div>
+  </section>
+
+  <!-- projects -->
+  <section id="projects" class="py-12 px-6 bg-white">
+    <h2 class="text-3xl font-bold text-center mb-6">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bg-yellow-100 p-4 shadow rounded">
+        <h3 class="text-xl font-semibold">Hostel Mess Management System</h3>
+        <p class="mt-2">The Hostel Mess Management System lets students vote for 
+meals, and the system creates menus based on their preferences, promoting transparency and 
+student involvement.</p>
+      </div>
+
+      <div class="bg-yellow-100 p-4 shadow rounded">
+        <h3 class="text-xl font-semibold">AI Quiz Generator</h3>
+        <p class="mt-2">  An intelligent web application that automatically generates quiz questions using Artificial Intelligence. 
+    Users can enter a topic, and the system creates multiple-choice questions with answers in real-time.</p>
+      </div>
+
+      <div class="bg-yellow-100 p-4 shadow rounded">
+        <h3 class="text-xl font-semibold">Language Learning Web Application</h3>
+        <p class="mt-2"> Developed a web-based multilingual vocabulary learning 
+app. Planned language-based word-lists, quizzes and results to offer real-time experience.</p>
+      </div>
+
+    </div>
+  </section>
+
+ <!-- contact -->
+  <section id="contact" class="py-12 text-center bg-yellow-400">
+    <h2 class="text-3xl font-bold mb-4">Contact</h2>
+    <p>Email: makhila304@gmail.com</p>
+    <p>Phone: +91 7483144168</p>
+    <p>LinkedIn: www.linkedin.com/in/akhila-m7</p>
+  </section>
+
+</body>
+</html>
